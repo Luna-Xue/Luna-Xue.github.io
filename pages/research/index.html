@@ -54,7 +54,7 @@ extra_scripts:
 
 <hr class="mt3 mb3">
 
-<h3>Additional Conference Publications</h3>
+<h3 id="additional-conference-publications">Additional Conference Publications</h3>
 <ol reversed class="news-full-list">
 {% for project in site.data.projects %}
 {% unless project.hidden %}
@@ -67,6 +67,7 @@ extra_scripts:
   {% endif %}
   <br><span style="font-size:.9em">{{ project.authors }}</span>
   <br><b>{{ project.publish }}</b>
+  {% if project.citation_url %}<a class="paper-attach h5" href="{{ project.citation_url | escape }}" aria-label="BibTeX citation for {{ project.name | escape }}">Cite</a>{% endif %}
 </li>
 {% endif %}
 {% endunless %}

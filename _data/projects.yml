@@ -20,6 +20,20 @@
           note      = {Accepted for presentation}
         }
 
+- name: "SwimCoachAI: A Multimodal Wearable System for Swimming Rhythm Sensing and Coaching"
+  authors: >-
+    <a href="https://gustybear.github.io/author/xiaochan-xue/"><strong>Xiaochan Xue</strong></a>,
+    <a href="https://gustybear.github.io/author/haofan-cai/">Haofan Cai</a>,
+    <a href="https://gustybear.github.io/author/yanjun-pan/">Yanjun Pan</a>,
+    <a href="https://gustybear.github.io/author/shuqiong-wu/">Shuqiong Wu</a>,
+    <a href="https://gustybear.github.io/author/yao-zheng/">Yao Zheng</a>
+  publish: "2026 IEEE Annual Congress on Artificial Intelligence of Things (AIoT)"
+  type: "conference"
+  details: "https://gustybear.github.io/publication/xue-swimcoachai-multimodal-wearable-swimming-2026/"
+  citation_url: "https://gustybear.github.io/publication/xue-swimcoachai-multimodal-wearable-swimming-2026/cite.bib"
+  cate: ["spectrum_wireless"]
+  list_only: true
+
 - name: "Programmable Transmitarray-Assisted near-Field ISAC for in-Cabin Occupancy Sensing"
   authors: "Cho-Hao Yu, Thomas Yang, Saurabh Parkar, Haofan Cai, Yanjun Pan, Shuqiong Wu, <strong>Xiaochan Xue</strong>, Yao Zheng"
   publish: "2026 IEEE 1st Annual Integrated Sensing and Communication Conference (ISAC), Lisbon, Portugal"
