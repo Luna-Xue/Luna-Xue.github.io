@@ -33,6 +33,18 @@ share_description: >-
   </li>
 </ul>
 
+<h2 id="publications">Publications</h2>
+{% assign works = site.data.projects | where: "parent_project", page.url %}
+<ul>
+  {% for work in works %}
+  <li>
+    <a href="{{ work.details | relative_url }}"><strong>{{ work.name | escape }}</strong></a><br>
+    {{ work.authors }}<br>
+    {{ work.publish | escape }}
+  </li>
+  {% endfor %}
+</ul>
+
 <h2>Course Project Example</h2>
 
 <p>

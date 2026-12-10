@@ -5,11 +5,6 @@
 sections:
   - heading: "Security, Privacy & Trust"
     cards:
-      - title: "Authorization in 5G N2 Signaling"
-        subtitle: "Cross-association attacks on the 5G control plane · IEEE INFOCOM 2027"
-        image: "/assets/img/research-security.png"
-        url: "/projects/5g-n2-authorization/"
-
       - title: "Systematic Cellular Protocol Security Analysis"
         subtitle: "Specification-driven analysis and stateful implementation testing for cellular network security"
         image: "/assets/img/research-FBS.png"

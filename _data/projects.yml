@@ -3,11 +3,12 @@
   publish: "Accepted to IEEE INFOCOM 2027"
   type: "conference"
   details: "/projects/5g-n2-authorization/"
+  parent_project: "/projects/fake-base-station/"
   cate: ["network_security"]
   list_only: false
   attach:
     - label: "project"
-      url: "/projects/5g-n2-authorization/"
+      url: "/projects/fake-base-station/#publications"
       icon: "external-link"
     - label: "cite"
       type: "bibtex"

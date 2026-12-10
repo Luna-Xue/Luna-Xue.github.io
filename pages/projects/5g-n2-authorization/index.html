@@ -12,8 +12,10 @@ extra_scripts:
 
 {% assign paper = site.data.projects | where: "details", page.url | first %}
 {% assign citation = paper.attach | where: "type", "bibtex" | first %}
+{% assign parent_project = site.pages | where: "url", paper.parent_project | first %}
 
-<h2>Project overview</h2>
+<p>Part of <a href="{{ parent_project.url | relative_url }}#publications">{{ parent_project.title | escape }}</a>.</p>
+<h2>Paper overview</h2>
 <p>
   In a 5G network, base stations use the N2 interface to exchange control messages
   with the core network. This paper studies how authorization applies across those
