@@ -1,25 +1,35 @@
 {% capture project_title_element %}{% if include.project_title_element %}{{ include.project_title_element }}{% else %}h4{% endif %}{% endcapture %}
+{% assign has_thumbnail = include.project.image | default: include.project.photo_placeholder %}
 
 <div
   class="mxn2 clearfix mt1 py1{% unless include.exclude_divider %} border-bottom border-light-gray {% endunless %} filterDiv show {{ include.project.cate | join: ' ' }}"
   id="{{ include.project.name | downcase | replace:' ','-' | remove:',' }}">
 
-  {% if include.project.image and include.project.image != "" %}
+  {% if has_thumbnail %}
   <div class="col sm-col-4 px2">
-    {% capture image_path %}projects/{{ include.project.image }}{% endcapture %}
-
-    {% if include.project.details and include.project.details != "" %}
-    <a href="{{ include.project.details }}" target="_blank" rel="noopener">
+    {% capture thumbnail %}
+      {% if include.project.image and include.project.image != "" %}
+      {% capture image_path %}projects/{{ include.project.image }}{% endcapture %}
       {% include image.html path=image_path alt=include.project.name %}
+      {% else %}
+      <span class="publication-photo-placeholder">
+        <i class="fa fa-camera" aria-hidden="true"></i>
+        Photo forthcoming
+      </span>
+      {% endif %}
+    {% endcapture %}
+    {% if include.project.details and include.project.details != "" %}
+    <a href="{{ include.project.details }}" target="_blank" rel="noopener" aria-label="{{ include.project.name | escape }}">
+      {{ thumbnail }}
     </a>
     {% else %}
-      {% include image.html path=image_path alt=include.project.name %}
+      {{ thumbnail }}
     {% endif %}
   </div>
 
   {% endif %}
 
-  <div class="col {% if include.project.image and include.project.image != "" %}sm-col-8{% else %}col-12{% endif %} px2">
+  <div class="col {% if has_thumbnail %}sm-col-8{% else %}col-12{% endif %} px2">
     {% if include.project.details and include.project.details != "" %}
     <a href="{{ include.project.details }}" target="_blank" rel="noopener"
        name="{{ include.project.name | downcase | replace:' ','-' | remove:',' }}">

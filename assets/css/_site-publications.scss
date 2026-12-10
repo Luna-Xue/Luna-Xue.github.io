@@ -112,6 +112,23 @@
 }
 
 // ---------- Publication Cards ----------
+.publication-photo-placeholder {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: .4rem;
+  aspect-ratio: 16 / 9;
+  box-sizing: border-box;
+  border: 1px dashed #c1cec7;
+  border-radius: 6px;
+  background: #f4f7f5;
+  color: #506158;
+  font: .85rem "Open Sans", sans-serif;
+
+  .fa { font-size: 1.3rem; }
+}
+
 li.filterDiv.show { display: list-item; }
 
 div.filterDiv {
