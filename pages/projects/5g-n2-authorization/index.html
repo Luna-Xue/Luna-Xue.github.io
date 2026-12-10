@@ -1,0 +1,43 @@
+---
+layout: default
+title: "Admission Is Not Authorization: Cross-Association Attacks on 5G N2 Signaling"
+subtitle: "Accepted to IEEE INFOCOM 2027"
+include_header: page_header.html
+nav_item: Projects
+permalink: /projects/5g-n2-authorization/
+share_description: "Saurabh Parkar, Xiaochan Xue, and Shucheng Yu study authorization across signaling associations on the 5G N2 interface."
+extra_scripts:
+  - /assets/js/papers.js
+---
+
+{% assign paper = site.data.projects | where: "details", page.url | first %}
+{% assign citation = paper.attach | where: "type", "bibtex" | first %}
+
+<h2>Project overview</h2>
+<p>
+  In a 5G network, base stations use the N2 interface to exchange control messages
+  with the core network. This paper studies how authorization applies across those
+  signaling associations. When a base station joins the network, which signaling
+  actions should it be allowed to take on behalf of a connected device?
+</p>
+
+<h2>Authors and affiliations</h2>
+<p>Saurabh Parkar<sup>1</sup>, <strong>Xiaochan Xue</strong><sup>1</sup>, and Shucheng Yu<sup>2</sup></p>
+<ol>
+  <li>Department of Electrical and Computer Engineering, University of Hawaiʻi at Mānoa, HI 96822, USA</li>
+  <li>Department of Graduate Computer Science and Engineering, Yeshiva University, NY 10033, USA</li>
+</ol>
+<p>
+  <a href="mailto:sparkar@hawaii.edu">sparkar@hawaii.edu</a>,
+  <a href="mailto:xxue@hawaii.edu">xxue@hawaii.edu</a>,
+  <a href="mailto:shucheng.yu@yu.edu">shucheng.yu@yu.edu</a>
+</p>
+
+<h2>Citation</h2>
+<p>
+  S. Parkar, X. Xue, and S. Yu, “{{ paper.name }},” accepted for presentation at
+  <em>IEEE INFOCOM 2027</em>.
+</p>
+<button type="button" class="btn active hint--top" data-hint="Click to copy BibTeX"
+        data-bibtex="{{ citation.content | strip | escape }}" onclick="copyBibtex(this)">Copy BibTeX</button>
+<pre class="bibtex-box"><code>{{ citation.content | strip | escape }}</code></pre>

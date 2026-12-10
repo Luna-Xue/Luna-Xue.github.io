@@ -10,7 +10,7 @@
   description: "AI-native wireless networking and ISAC for intelligent IoT, focusing on AI-RAN architectures, real-time sensing-communication integration, and closed-loop system intelligence."
 
 - title: "Security, Privacy & Trust"
-  url: "/pages/research/?tags=privacy_ml"
+  url: "/pages/research/?tags=network_security"
   image: "/assets/img/research-security.png"
   description: "Secure and privacy-preserving FutureG wireless intelligence, including AI-RAN/O-RAN security, ISAC-enabled sensing, confidential computing, federated learning, and robust edge AI."
 

@@ -1,3 +1,25 @@
+- name: "Admission Is Not Authorization: Cross-Association Attacks on 5G N2 Signaling"
+  authors: "Saurabh Parkar, <strong>Xiaochan Xue</strong>, Shucheng Yu"
+  publish: "Accepted to IEEE INFOCOM 2027"
+  type: "conference"
+  details: "/projects/5g-n2-authorization/"
+  cate: ["network_security"]
+  list_only: false
+  attach:
+    - label: "project"
+      url: "/projects/5g-n2-authorization/"
+      icon: "external-link"
+    - label: "cite"
+      type: "bibtex"
+      content: |
+        @inproceedings{parkar2027admission,
+          author    = {Saurabh Parkar and Xiaochan Xue and Shucheng Yu},
+          title     = {Admission Is Not Authorization: Cross-Association Attacks on {5G} {N2} Signaling},
+          booktitle = {IEEE INFOCOM 2027 - IEEE Conference on Computer Communications},
+          year      = {2027},
+          note      = {Accepted for presentation}
+        }
+
 - name: "Programmable Transmitarray-Assisted near-Field ISAC for in-Cabin Occupancy Sensing"
   authors: "Cho-Hao Yu, Thomas Yang, Saurabh Parkar, Haofan Cai, Yanjun Pan, Shuqiong Wu, <strong>Xiaochan Xue</strong>, Yao Zheng"
   publish: "2026 IEEE 1st Annual Integrated Sensing and Communication Conference (ISAC), Lisbon, Portugal"
@@ -209,7 +231,7 @@
   type: "conference"
   image: "ICC2023-wide.png"
   details: "https://ieeexplore.ieee.org/abstract/document/10278765/"
-  cate: ["federated_learning", "wireless_security"]
+  cate: ["federated_learning", "network_security"]
   list_only: false
   attach:
     - label: "paper"
@@ -233,7 +255,7 @@
   type: "conference"
   image: "INFOCOM2023.png"
   details: "https://ieeexplore.ieee.org/abstract/document/10229007"
-  cate: ["wireless_security"]
+  cate: ["network_security"]
   list_only: false
   attach:
     - label: "paper"
@@ -257,7 +279,7 @@
   type: "conference"
   image: "ICC2021.jpg"
   details: "https://ieeexplore.ieee.org/abstract/document/9500643/"
-  cate: ["spectrum_wireless", "wireless_security"]
+  cate: ["spectrum_wireless"]
   list_only: true
   attach:
     - label: "paper"
@@ -284,7 +306,7 @@
   type: "conference"
   image: ""
   details: "https://ieeexplore.ieee.org/abstract/document/8761231/"
-  cate: ["wireless_security", "spectrum_wireless"]
+  cate: ["network_security", "spectrum_wireless"]
   list_only: true
   attach:
     - label: "paper"

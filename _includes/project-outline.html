@@ -4,6 +4,7 @@
   class="mxn2 clearfix mt1 py1{% unless include.exclude_divider %} border-bottom border-light-gray {% endunless %} filterDiv show {{ include.project.cate | join: ' ' }}"
   id="{{ include.project.name | downcase | replace:' ','-' | remove:',' }}">
 
+  {% if include.project.image and include.project.image != "" %}
   <div class="col sm-col-4 px2">
     {% capture image_path %}projects/{{ include.project.image }}{% endcapture %}
 
@@ -16,7 +17,9 @@
     {% endif %}
   </div>
 
-  <div class="col sm-col-8 px2">
+  {% endif %}
+
+  <div class="col {% if include.project.image and include.project.image != "" %}sm-col-8{% else %}col-12{% endif %} px2">
     {% if include.project.details and include.project.details != "" %}
     <a href="{{ include.project.details }}" target="_blank" rel="noopener"
        name="{{ include.project.name | downcase | replace:' ','-' | remove:',' }}">
@@ -40,7 +43,7 @@
         {% case tag %}
           {% when "ai_ran" %}AI-RAN
           {% when "isac" %}ISAC
-          {% when "wireless_security" %}Wireless Security
+          {% when "network_security" %}Network Security
           {% when "federated_learning" %}Federated Learning
           {% when "distributed_learning" %}Distributed Learning
           {% when "smart_agents" %}Smart Agents

@@ -1,5 +1,5 @@
 var allTags = [
-  'wireless_security',
+  'network_security',
   'ai_ran',
   'isac',
   'federated_learning',
@@ -175,8 +175,11 @@ try {
   var urlTagsParam = urlParams.get('tags');
 
   if (urlTagsParam) {
-    var urlTags = urlTagsParam.split(' ').filter(function(t) {
-      return allTags.indexOf(t) > -1;
+    var urlTags = urlTagsParam.split(' ').map(function(tag) {
+      // Keep existing publication bookmarks working after the category rename.
+      return tag === 'wireless_security' || tag === 'privacy_ml' ? 'network_security' : tag;
+    }).filter(function(tag, index, items) {
+      return allTags.indexOf(tag) > -1 && items.indexOf(tag) === index;
     });
 
     if (urlTags.length > 0) {

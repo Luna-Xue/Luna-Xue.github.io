@@ -7,7 +7,7 @@ subtitle: <p>For the complete publication list, please visit my <a class='news-l
 include_header: page_header.html
 nav_item: Publications
 share_image: "/assets/img/share/wings-publications.png"
-share_description: "Selected publications on wireless security, AI-RAN/O-RAN, integrated sensing and communication, federated learning, and intelligent systems."
+share_description: "Selected publications on network security, AI-RAN/O-RAN, integrated sensing and communication, federated learning, and intelligent systems."
 extra_scripts:
 - /assets/js/papers.js
 ---
@@ -15,8 +15,8 @@ extra_scripts:
 <div class="project overview publication-filter">
     <span class="publication-filter-label">Filter publications by clicking the tags below.</span>
     <div id="myBtnContainer" class="publication-filter-buttons">
-        <button class="btn active wireless_security" onclick="filterSelection('wireless_security')">
-            <i class="fa fa-fw fa-tag"></i> Wireless Security
+        <button class="btn active network_security" onclick="filterSelection('network_security')">
+            <i class="fa fa-fw fa-tag"></i> Network Security
         </button>
         <button class="btn active ai_ran" onclick="filterSelection('ai_ran')">
             <i class="fa fa-fw fa-tag"></i> AI-RAN / O-RAN
@@ -59,7 +59,7 @@ extra_scripts:
 {% for project in site.data.projects %}
 {% unless project.hidden %}
 {% if project.list_only and project.type != "journal" and project.type != "workshop" %}
-<li>
+<li{% if project.cate %} class="filterDiv show {{ project.cate | join: ' ' }}"{% endif %}>
   {% if project.details and project.details != "" %}
   <a href="{{ project.details }}" target="_blank" rel="noopener"><strong>{{ project.name }}</strong></a>
   {% else %}
@@ -78,7 +78,7 @@ extra_scripts:
 {% for project in site.data.projects %}
 {% unless project.hidden %}
 {% if project.list_only and project.type == "journal" %}
-<li>
+<li{% if project.cate %} class="filterDiv show {{ project.cate | join: ' ' }}"{% endif %}>
   {% if project.details and project.details != "" %}
   <a href="{{ project.details }}" target="_blank" rel="noopener"><strong>{{ project.name }}</strong></a>
   {% else %}
@@ -97,7 +97,7 @@ extra_scripts:
 {% for project in site.data.projects %}
 {% unless project.hidden %}
 {% if project.list_only and project.type == "workshop" %}
-<li>
+<li{% if project.cate %} class="filterDiv show {{ project.cate | join: ' ' }}"{% endif %}>
   {% if project.details and project.details != "" %}
   <a href="{{ project.details }}" target="_blank" rel="noopener"><strong>{{ project.name }}</strong></a>
   {% else %}
