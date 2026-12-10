@@ -8,7 +8,7 @@ var allTags = [
   'spectrum_wireless'
 ];
 
-var tags = allTags.slice(); // start with all active
+var tags = []; // No selected tags means no filter.
 
 function modifyTag(c) {
   var idx = tags.indexOf(c);
@@ -16,11 +16,6 @@ function modifyTag(c) {
     tags.push(c);
   } else {
     tags.splice(idx, 1);
-  }
-
-  // If user turns everything off, show all again
-  if (tags.length === 0) {
-    tags = allTags.slice();
   }
 }
 
@@ -34,7 +29,7 @@ function filterSelection(c) {
   // Show/hide publication entries
   var divs = document.getElementsByClassName("filterDiv");
   for (var i = 0; i < divs.length; i++) {
-    var isMatch = tags.some(function(tag) {
+    var isMatch = !tags.length || tags.some(function(tag) {
       return divs[i].className.split(" ").indexOf(tag) > -1;
     });
 
@@ -48,7 +43,7 @@ function filterSelection(c) {
   // Sync paper tags
   var paperTags = document.getElementsByClassName('paper-tag');
   for (var j = 0; j < paperTags.length; j++) {
-    var isActive = tags.some(function(tag) {
+    var isActive = !tags.length || tags.some(function(tag) {
       return paperTags[j].className.split(" ").indexOf(tag) > -1;
     });
 
@@ -67,11 +62,9 @@ function filterSelection(c) {
   for (var k = 0; k < btns.length; k++) {
     var btnTag = getBtnTag(btns[k]);
 
-    if (btnTag && tags.indexOf(btnTag) > -1) {
-      w3AddClass(btns[k], "active");
-    } else {
-      w3RemoveClass(btns[k], "active");
-    }
+    var selected = tags.indexOf(btnTag) > -1;
+    btns[k].classList.toggle('active', selected);
+    btns[k].setAttribute('aria-pressed', String(selected));
   }
 }
 
@@ -167,7 +160,7 @@ function copyBibtex(el) {
 }
 
 // Initialize on page load
-filterSelection(allTags.slice());
+filterSelection(tags);
 
 // Handle URL-based filtering, e.g. ?tags=isac ai_ran
 try {
