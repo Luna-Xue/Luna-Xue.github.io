@@ -2,8 +2,7 @@ var allTags = [
   'network_security',
   'ai_ran',
   'isac',
-  'federated_learning',
-  'distributed_learning',
+  'federated_distributed_learning',
   'smart_agents',
   'spectrum_wireless'
 ];
@@ -170,6 +169,7 @@ try {
   if (urlTagsParam) {
     var urlTags = urlTagsParam.split(' ').map(function(tag) {
       // Keep existing publication bookmarks working after the category rename.
+      if (tag === 'federated_learning' || tag === 'distributed_learning') return 'federated_distributed_learning';
       return tag === 'wireless_security' || tag === 'privacy_ml' ? 'network_security' : tag;
     }).filter(function(tag, index, items) {
       return allTags.indexOf(tag) > -1 && items.indexOf(tag) === index;

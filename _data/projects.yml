@@ -64,7 +64,8 @@
   type: "conference"
   image: "2026_globecom_tadd_system.png"
   details: "/assets/files/2026_GLOBECOM_TADD.pdf"
-  cate: ["ai_ran", "distributed_learning", "spectrum_wireless"]
+  cate: ["ai_ran", "federated_distributed_learning", "spectrum_wireless"]
+  learning_method: "Distributed Distillation"
   list_only: false
   attach:
     - label: "paper"
@@ -246,7 +247,8 @@
   type: "conference"
   image: "ICC2023-wide.png"
   details: "https://ieeexplore.ieee.org/abstract/document/10278765/"
-  cate: ["federated_learning", "network_security"]
+  cate: ["federated_distributed_learning", "network_security"]
+  learning_method: "Federated Learning"
   list_only: false
   attach:
     - label: "paper"
