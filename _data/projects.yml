@@ -1,6 +1,6 @@
 - name: "Admission Is Not Authorization: Cross-Association Attacks on 5G N2 Signaling"
   authors: "Saurabh Parkar, <strong>Xiaochan Xue</strong>, Shucheng Yu"
-  publish: "IEEE International Conference on Computer Communications (INFOCOM 2027)"
+  publish: "IEEE International Conference on Computer Communications (INFOCOM 2027) · Acceptance rate: 16.75%"
   type: "conference"
   photo_placeholder: true
   details: "/projects/5g-n2-authorization/"
@@ -262,7 +262,7 @@
 
 - name: "Secure Device Trust Bootstrapping Against Collaborative Signal Modification Attacks"
   authors: "<strong>Xiaochan Xue</strong>, Shucheng Yu, Min Song"
-  publish: "IEEE Conference on Computer Communications (INFOCOM), 2023"
+  publish: "IEEE Conference on Computer Communications (INFOCOM), 2023 · Acceptance rate: 19.21%"
   type: "conference"
   image: "INFOCOM2023.png"
   details: "https://ieeexplore.ieee.org/abstract/document/10229007"
