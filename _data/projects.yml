@@ -24,7 +24,7 @@
 
 - name: "SwimCoachAI: A Multimodal Wearable System for Swimming Rhythm Sensing and Coaching"
   authors: "<strong>Xiaochan Xue</strong>, Haofan Cai, Yanjun Pan, Shuqiong Wu, Yao Zheng"
-  publish: "2026 IEEE Annual Congress on Artificial Intelligence of Things (AIoT)"
+  publish: "IEEE Annual Congress on Artificial Intelligence of Things (AIoT), 2026"
   type: "conference"
   cate: ["spectrum_wireless"]
   list_only: true
